@@ -1,0 +1,1 @@
+data "aws_caller_identity" "current" {} # To get the ARN of the identity running Terraform
